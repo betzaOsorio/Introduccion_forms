@@ -1,0 +1,17 @@
+C:\Users\cosor\Documents\Betza\Programacion\Semestre 2\Visual Basic\Introduccion_formularios\Introduccion_formularios\bin\Debug\net8.0-windows\Introduccion_formularios.exe
+C:\Users\cosor\Documents\Betza\Programacion\Semestre 2\Visual Basic\Introduccion_formularios\Introduccion_formularios\bin\Debug\net8.0-windows\Introduccion_formularios.deps.json
+C:\Users\cosor\Documents\Betza\Programacion\Semestre 2\Visual Basic\Introduccion_formularios\Introduccion_formularios\bin\Debug\net8.0-windows\Introduccion_formularios.runtimeconfig.json
+C:\Users\cosor\Documents\Betza\Programacion\Semestre 2\Visual Basic\Introduccion_formularios\Introduccion_formularios\bin\Debug\net8.0-windows\Introduccion_formularios.dll
+C:\Users\cosor\Documents\Betza\Programacion\Semestre 2\Visual Basic\Introduccion_formularios\Introduccion_formularios\bin\Debug\net8.0-windows\Introduccion_formularios.pdb
+C:\Users\cosor\Documents\Betza\Programacion\Semestre 2\Visual Basic\Introduccion_formularios\Introduccion_formularios\obj\Debug\net8.0-windows\Introduccion_formularios.Form1.resources
+C:\Users\cosor\Documents\Betza\Programacion\Semestre 2\Visual Basic\Introduccion_formularios\Introduccion_formularios\obj\Debug\net8.0-windows\Introduccion_formularios.csproj.GenerateResource.cache
+C:\Users\cosor\Documents\Betza\Programacion\Semestre 2\Visual Basic\Introduccion_formularios\Introduccion_formularios\obj\Debug\net8.0-windows\Introduccion_formularios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cosor\Documents\Betza\Programacion\Semestre 2\Visual Basic\Introduccion_formularios\Introduccion_formularios\obj\Debug\net8.0-windows\Introduccion_formularios.AssemblyInfoInputs.cache
+C:\Users\cosor\Documents\Betza\Programacion\Semestre 2\Visual Basic\Introduccion_formularios\Introduccion_formularios\obj\Debug\net8.0-windows\Introduccion_formularios.AssemblyInfo.cs
+C:\Users\cosor\Documents\Betza\Programacion\Semestre 2\Visual Basic\Introduccion_formularios\Introduccion_formularios\obj\Debug\net8.0-windows\Introduccion_formularios.csproj.CoreCompileInputs.cache
+C:\Users\cosor\Documents\Betza\Programacion\Semestre 2\Visual Basic\Introduccion_formularios\Introduccion_formularios\obj\Debug\net8.0-windows\Introduccion_formularios.dll
+C:\Users\cosor\Documents\Betza\Programacion\Semestre 2\Visual Basic\Introduccion_formularios\Introduccion_formularios\obj\Debug\net8.0-windows\refint\Introduccion_formularios.dll
+C:\Users\cosor\Documents\Betza\Programacion\Semestre 2\Visual Basic\Introduccion_formularios\Introduccion_formularios\obj\Debug\net8.0-windows\Introduccion_formularios.pdb
+C:\Users\cosor\Documents\Betza\Programacion\Semestre 2\Visual Basic\Introduccion_formularios\Introduccion_formularios\obj\Debug\net8.0-windows\Introduccion_formularios.genruntimeconfig.cache
+C:\Users\cosor\Documents\Betza\Programacion\Semestre 2\Visual Basic\Introduccion_formularios\Introduccion_formularios\obj\Debug\net8.0-windows\ref\Introduccion_formularios.dll
+C:\Users\cosor\Documents\Betza\Programacion\Semestre 2\Visual Basic\Introduccion_formularios\Introduccion_formularios\obj\Debug\net8.0-windows\Introduccion_formularios.Properties.Resources.resources
